@@ -1,0 +1,37 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:nexushr
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    database-platform: org.hibernate.dialect.H2Dialect
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+  ai:
+    huggingface:
+      chat:
+        api-key: mock-key-for-testing
+        url: https://api-inference.huggingface.co/models/test
+
+app:
+  jwt:
+    secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970337336763979244226452948404D635166546A576E5A7234753778214125442A47
+    expiration-ms: 86400000
+
+huggingface:
+  api:
+    token: mock-token
+    url: https://api-inference.huggingface.co/models/cardiffnlp/twitter-roberta-base-sentiment-latest
