@@ -8,6 +8,24 @@ _Production-Grade Java Full-Stack HR System with Real-Time Analytics_
 
 The entire application — backend, frontend, PostgreSQL, and Redis — runs with a **single command**:
 
+##🧾 Project Summary & Work Completed
+
+This project was tested and validated by me as a QA Tester (Software Tester) in a local development environment.
+
+🧩 Architecture Overview
+The frontend is developed using Vite and runs on the development server at http://localhost:5173 in a separate terminal.
+The backend is built using Spring Boot and runs on a configured port (8083) in a separate terminal.
+Both frontend and backend communicate through RESTful APIs to ensure proper data flow and functionality.
+The application uses an H2 in-memory database for development and testing purposes.
+✅ Work Completed
+Successfully tested the complete application in a local environment.
+Verified that the Spring Boot backend is running without errors.
+Confirmed that the Vite frontend is running separately and working correctly.
+Ensured proper communication between frontend and backend via REST APIs.
+Tested core functionalities including user authentication and data persistence.
+Verified that data is correctly stored and retrieved from the H2 database.
+SMTP/email configuration was skipped as it is not required for local testing.
+
 ```bash
 # Clone and run
 git clone <repo-url>
@@ -18,7 +36,7 @@ docker compose up --build
 | Service     | URL                              | Description                  |
 | :---------- | :------------------------------- | :--------------------------- |
 | Frontend    | http://localhost:5173            | React + Vite Dev Server      |
-| Backend API | http://localhost:8080/api        | Spring Boot REST API         |
+| Backend API | http://localhost:8083/api        | Spring Boot REST API         |
 | PostgreSQL  | localhost:5432                   | Database (nexushr db)        |
 | Redis       | localhost:6379                   | Session Cache                |
 
